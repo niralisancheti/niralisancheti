@@ -96,11 +96,6 @@ I'm a B.Tech Computer Engineering student passionate about building modern web a
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=niralisancheti&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" width="100%" alt="GitHub Trophies"/>
-</p>
 
 ---
 
@@ -116,14 +111,6 @@ I'm a B.Tech Computer Engineering student passionate about building modern web a
   <a href="mailto:niralisancheti1405@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-</p>
-
----
-
-## 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=niralisancheti&label=PROFILE%20VIEWS&color=7AA2F7&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 ---
